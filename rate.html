@@ -2,19 +2,29 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>ratit</title>
+  <title>rate it</title>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <h1 id="text">pls rate us</h1>
-  <img id="img" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTkEX3130dSVDwdzPWf-g1qldkKLn2jcnPBrut88xpMA&s=10">
+  <h1 id="text">pls rate me</h1>
+  <img alt="real-img" class="aimg" width="700" height="700" id="img" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVifPgf_AhH-5qZleB5Qyrl4MJBvTkRq2_cpfaLGc4F2QX79g3AGyGIhI&s=10">
+  <br>
   <span class="fa fa-star" id="1" onclick="rate(1)"></span>
   <span class="fa fa-star" id="2" onclick="rate(2)"></span>
   <span class="fa fa-star" id="3" onclick="rate(3)"></span>
   <span class="fa fa-star" id="4" onclick="rate(4)"></span>
   <span class="fa fa-star" id="5" onclick="rate(5)"></span>
-
+  <div class="fixed-score" id="fixed-score">
+    <p>i think you made a mistake let me fix it for you:</p>
+    <span class="fa fa-star checked"></span>
+    <span class="fa fa-star checked"></span>
+    <span class="fa fa-star checked"></span>
+    <span class="fa fa-star checked"></span>
+    <span class="fa fa-star checked"></span>
+    <span class="fa fa-star checked"></span>
+    <p>now it's better</p>
+  </div>
   <script src="script.js"></script>
 </body>
 </html>
